@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aries-strategy-sdk"
+version = "0.1.0"
+description = "The contract (StrategyAdapter Protocol + neutral DTOs) every ARIES trading strategy implements. Strategy packages and the ARIES backend both depend on this."
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
